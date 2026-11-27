@@ -1,19 +1,19 @@
 {
-    "version": "5.7.1",
+    "version": "5.8.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/webcodr/jwtd/releases/download/v5.7.1/jwtd-windows-amd64.tar.gz",
+            "url": "https://github.com/webcodr/jwtd/releases/download/v5.8.0/jwtd-windows-amd64.tar.gz",
             "bin": [
                 "jwtd.exe"
             ],
-            "hash": "45bf7d1968a21cd2ed3ada229f623984dec0d7b4c316c76e8ea5b718d9e84440"
+            "hash": "d2c8894825d52739a6ed2f1a62fd62fc293ac1133fbe366d789cc1364e1fd9ac"
         },
         "arm64": {
-            "url": "https://github.com/webcodr/jwtd/releases/download/v5.7.1/jwtd-windows-arm64.tar.gz",
+            "url": "https://github.com/webcodr/jwtd/releases/download/v5.8.0/jwtd-windows-arm64.tar.gz",
             "bin": [
                 "jwtd.exe"
             ],
-            "hash": "313e1aacc107ac8084c0b0b4f98db74a57f1422ab7ab02747561c2b577f00765"
+            "hash": "385fabf284acc2bdccfc5c694014c3ef89a0fb717ea6eb038c6685db60d052aa"
         }
     },
     "homepage": "https://github.com/webcodr/jwtd",
